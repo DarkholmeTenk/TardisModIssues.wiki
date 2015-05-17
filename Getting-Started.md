@@ -35,5 +35,40 @@ Simply put the right recipe in to the top of the lab and the output will be prod
 
 **The recipes can be found at** http://imgur.com/a/4B7cv
 
+## Roundels
+
+Getting power and items from one part of the TARDIS to another can mean running a lot of cables, so to get around this, you can simply take the cover off a roundel and use the TARDIS's internal wiring and piping to transport stuff from one part of the TARDIS to another.
+
+Simply screwdriver a roundel in Reconfigure mode to pop the top off.
+
+Place a TARDIS Cable Interface onto it.
+
+Run cables to/from it.
+
+![Roundels1] (http://i.imgur.com/A8WsDbi.png)
+
+There is also a Nanogene Capsule which can be applied to an open roundel to provide healing to those nearby at the cost of Artron Energy and a Mass-Energy Interface which allows you to run ME Systems through the TARDIS's internal cabling.
+
+Landing pads can also have cable interfaces applied to them to allow the TARDIS that is landed on them to interface with the outside world.
+
+## Flight
+
+(Slightly old) TARDIS navigation manual: http://tardis.darkcraft.io/
+
+Navigating is something which you get a feel for over time. Once you take off, energy will be expended to increase your speed up to its maximum (which is dictated by the speed lever). You will travel at this speed until you either reach your destination or land mid-flight.
+
+When a button turns blue during flight, it means that you must correct this control or risk an explosion and damage to your TARDIS. Activating all the buttons also increases your TARDIS's level which unlocks new abilities and system upgrades. At higher speeds, the buttons can be much harder to press. Once you get above a certain TARDIS level, you will gain access to the Stabilizers which remove the need to press these buttons.
+
+There is also a lever which toggles uncoordinated flight mode, during which you won't move but will slowly gain experience by activating the buttons. Also, this gives you the ability to change your destination using the navigation controls without losing speed.
+
+Having the Land-Ground Control activated at all times is usually a good plan as it will make sure you land on the ground rather than in the air.
+
+If the door is obstructed, the best bet is to try to rotate your TARDIS by turning the rotation wheel and taking off again without changing your destination.
+
+There is WAILA support for the console, which makes life a lot easier.
+
+
+
+
 
 
