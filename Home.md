@@ -1,2 +1,2 @@
 
-![WikiImage] (http://i.imgur.com/GJrYnsU.png)
+![WikiImage] (http://i.imgur.com/FdpidFh.png)
