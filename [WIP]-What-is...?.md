@@ -12,8 +12,10 @@ The Key is used for first time TARDIS summoning and locking/unlocking a TARDIS.
 
 <img src="http://i.imgur.com/7lChXQL.png" width="250">
 
-Kontron Crystals are loot found in Dungeons and also Under Thaumcraft Spider Trees
+Kontron Crystals are loot found in Dungeons and also under Thaumcraft Spider Trees
 
 They are used for Crafting TARDIS Keys and Basic Artron Batteries
 
 ## Artron Batteries
+
+
